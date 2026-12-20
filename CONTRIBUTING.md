@@ -29,4 +29,4 @@ Add deterministic regressions for changed behavior. Keep fixtures synthetic and 
 
 ## Commit style
 
-Prefer small commits with a clear behavioral rationale. By contributing, you agree that your contribution is licensed under Apache-2.0.
+Prefer small commits with a clear behavioral rationale. For new contributions, see [LICENSE](LICENSE) for the current MITNC-1.0 terms; earlier grants are unchanged.

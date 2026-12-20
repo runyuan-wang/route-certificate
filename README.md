@@ -197,4 +197,4 @@ PROJECT.json                 machine-readable project/profile manifest
 
 ## License
 
-Apache License 2.0. See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)** ([LICENSE](LICENSE), `LicenseRef-MITNC-1.0`). This is a source-available license, not OSI-approved open source. Third-party materials, separately licensed components, and rights already granted under earlier versions retain their existing terms. See also [`NOTICE`](NOTICE).
